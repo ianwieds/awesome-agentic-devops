@@ -145,6 +145,7 @@ Agentic DevOps puts AI agents to work on operations: they investigate incidents,
 - [Cloud Run MCP](https://github.com/GoogleCloudPlatform/cloud-run-mcp) - MCP server that deploys apps to Google Cloud Run.
 - [Cloudflare MCP](https://github.com/cloudflare/mcp-server-cloudflare) - Cloudflare MCP servers for Workers, DNS, logs and other account services.
 - [DigitalOcean MCP](https://github.com/digitalocean-labs/mcp-digitalocean) - MCP server for managing DigitalOcean apps, droplets and other resources.
+- [Emisar](https://github.com/AndrewDryga/emisar) - Policy-checked infrastructure actions through MCP, with approvals and audit logs.
 - [gcloud MCP](https://github.com/googleapis/gcloud-mcp) - MCP server that lets agents run gcloud commands against Google Cloud.
 - [Heroku MCP Server](https://github.com/heroku/heroku-mcp-server) - MCP server that manages Heroku apps through the Heroku CLI.
 - [Microsoft MCP](https://github.com/microsoft/mcp) - Catalog of official Microsoft MCP servers, the Azure MCP Server among them.
