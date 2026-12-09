@@ -135,6 +135,7 @@ Agentic DevOps puts AI agents to work on operations: they investigate incidents,
 - [GitLab Duo Agent Platform](https://about.gitlab.com/gitlab-duo-agent-platform/) - GitLab platform where agents and flows act across planning, CI/CD and security.
 - [Harness Software Delivery Agent](https://www.harness.io/products/software-delivery-agent) - Harness agent that builds and repairs CI/CD pipelines and infrastructure as code.
 - [Nx Self-Healing CI](https://nx.dev/docs/features/ci-features/self-healing-ci) - Nx Cloud feature where an agent proposes fixes for failed CI tasks.
+- [ProPR](https://github.com/integry/propr) - Runs agents in isolated jobs to fix CI failures and open reviewable pull requests.
 - [Run Gemini CLI](https://github.com/google-github-actions/run-gemini-cli) - GitHub Action that runs Gemini CLI for triage, review and other workflow tasks.
 
 ## MCP servers for operations
