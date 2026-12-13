@@ -117,6 +117,7 @@ Agentic DevOps puts AI agents to work on operations: they investigate incidents,
 - [CloudOps Multi-Agent System](https://github.com/aws-samples/sample-cloudops-multi-agent-system) - AWS sample of agents that cover health, cost and networking across an organization.
 - [env zero](https://www.envzero.com) - Infrastructure-as-code control plane that gives agents one context for safe cloud changes.
 - [Firefly](https://www.firefly.ai) - Agents that codify your cloud as infrastructure as code and restore it after outages.
+- [Flinel](https://hoytics.com) - AI agent by Hoytics that answers Google Cloud questions, makes approved changes and checks results.
 - [Gemini Cloud Assist](https://cloud.google.com/products/gemini/cloud-assist) - Google Cloud assistant that designs, troubleshoots and tunes your deployments.
 - [Pulumi Neo](https://www.pulumi.com/product/neo/) - Pulumi agent that provisions, governs and optimizes infrastructure from requests.
 - [Red Hat Automation Coding Assistant](https://www.redhat.com/en/technologies/management/ansible/automation-coding-assistant) - Service, formerly Ansible Lightspeed, that writes Ansible YAML from prompts.
