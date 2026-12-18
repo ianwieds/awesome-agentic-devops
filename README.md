@@ -38,6 +38,7 @@ Agentic DevOps puts AI agents to work on operations: they investigate incidents,
 
 ### Hosted AI SRE agents
 
+- [AlertiGate](https://alertigate.com) - Self-hosted platform that investigates Kubernetes incidents and gates fixes.
 - [AWS DevOps Agent](https://aws.amazon.com/devops-agent/) - AWS agent that checks deployments and investigates incidents across your apps and tools.
 - [Azure SRE Agent](https://azure.microsoft.com/en-us/products/sre-agent) - Azure service that diagnoses production issues and runs mitigations on Azure resources.
 - [Causely](https://www.causely.ai) - Causal reasoning engine that hands AI agents the root cause behind production symptoms.
