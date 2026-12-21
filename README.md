@@ -50,6 +50,7 @@ Agentic DevOps puts AI agents to work on operations: they investigate incidents,
 - [Lightrun](https://lightrun.com) - Agents with live runtime context that find and fix failures in production software.
 - [NeuBird](https://neubird.ai) - Governed hub for the agents that touch production, with shared telemetry and memory.
 - [NOFire AI](https://www.nofire.ai) - Maps every production change, by human or agent, and points to the one that broke things.
+- [ReMynd](https://github.com/move37-com/remynd-mcp) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Resolve AI](https://resolve.ai) - AI SRE that goes on call for your team and works incidents through to resolution.
 - [RunWhen](https://www.runwhen.com) - Agents that collect data from your stack and run automation to triage tickets and issues.
 - [Sherlocks.ai](https://www.sherlocks.ai) - AI SRE that investigates incidents around the clock and finds their root cause.
