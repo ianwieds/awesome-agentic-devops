@@ -190,6 +190,7 @@ Agentic DevOps puts AI agents to work on operations: they investigate incidents,
 - [GitLab MCP Server](https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/) - GitLab MCP server for issues, merge requests and pipelines.
 - [Harness MCP Server](https://github.com/harness/mcp-server) - Harness MCP server for pipelines, deployments and other Harness resources.
 - [Jenkins MCP Server Plugin](https://github.com/jenkinsci/mcp-server-plugin) - Jenkins plugin that serves jobs and builds to agents over MCP.
+- [Zipline MCP Server](https://zipline.fast/docs/mcp) - Zipline MCP server for finding failed GitHub Actions runs, reading job logs and rerunning jobs.
 
 ## Skills and toolkits
 
